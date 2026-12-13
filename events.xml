@@ -5,7 +5,7 @@
     <link>https://carolinatheatre.org/events/</link>
     <description>Events and performances at Carolina Theatre of Durham</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:15:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:15:06 GMT</lastBuildDate>
     <item>
       <title>A Conversation with Pete Buttigieg (2027-02-02)</title>
       <link>https://carolinatheatre.org/a-conversation-with-pete-buttigieg/</link>
@@ -320,24 +320,6 @@
       <guid isPermaLink="true">https://carolinatheatre.org/tommy-emmanuel-cgpliving-in-the-light-tour/</guid>
       <ev:startdate>2026-12-06</ev:startdate>
       <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2026/05/TommyEmmanuel_CTD_WebsiteHeader_1440x810-500x280.jpg"/>
-    </item>
-    <item>
-      <title>Joshua Lozoff: Life is Magic (2026-12-05)</title>
-      <link>https://carolinatheatre.org/joshua-lozoff-life-is-magic-2/</link>
-      <description><![CDATA[Category: Family Saturday | 11:00am | Cinema One]]></description>
-      <pubDate>Mon, 5 Oct 2026 10:15:06 GMT</pubDate>
-      <guid isPermaLink="true">https://carolinatheatre.org/joshua-lozoff-life-is-magic-2/</guid>
-      <ev:startdate>2026-12-05</ev:startdate>
-      <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2026/06/26-27_FSS_JoshuaLozoff_1440x810-500x280.png"/>
-    </item>
-    <item>
-      <title>Maria Bamford (2026-12-05)</title>
-      <link>https://carolinatheatre.org/maria-bamford-2026-tour/</link>
-      <description><![CDATA[Category: Comedy | 7:30pm | Fletcher Hall]]></description>
-      <pubDate>Mon, 5 Oct 2026 10:15:06 GMT</pubDate>
-      <guid isPermaLink="true">https://carolinatheatre.org/maria-bamford-2026-tour/</guid>
-      <ev:startdate>2026-12-05</ev:startdate>
-      <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2026/02/MariaBamford-CTD-Website-1440x810-1-500x280.png"/>
     </item>
   </channel>
 </rss>
