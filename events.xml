@@ -5,7 +5,7 @@
     <link>https://carolinatheatre.org/events/</link>
     <description>Events and performances at Carolina Theatre of Durham</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:15:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:15:06 GMT</lastBuildDate>
     <item>
       <title>A Conversation with Pete Buttigieg (2027-02-02)</title>
       <link>https://carolinatheatre.org/a-conversation-with-pete-buttigieg/</link>
@@ -302,15 +302,6 @@
       <guid isPermaLink="true">https://carolinatheatre.org/the-ben-rector-christmas-tour/</guid>
       <ev:startdate>2026-12-18</ev:startdate>
       <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2026/08/BenRector-CTD-Website-1440x810-1-500x280.png"/>
-    </item>
-    <item>
-      <title>The Nutcracker with the Tchaikovsky Virtuosi Orchestra (2026-12-10)</title>
-      <link>https://carolinatheatre.org/the-nutcracker-7/</link>
-      <description><![CDATA[Category: Dance | 7:00pm | Fletcher Hall]]></description>
-      <pubDate>Mon, 5 Oct 2026 10:15:06 GMT</pubDate>
-      <guid isPermaLink="true">https://carolinatheatre.org/the-nutcracker-7/</guid>
-      <ev:startdate>2026-12-10</ev:startdate>
-      <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2024/09/CT-website-1440x810-2024--500x280.png"/>
     </item>
   </channel>
 </rss>
