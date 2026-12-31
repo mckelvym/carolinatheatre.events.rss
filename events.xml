@@ -5,7 +5,7 @@
     <link>https://carolinatheatre.org/events/</link>
     <description>Events and performances at Carolina Theatre of Durham</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:15:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:15:06 GMT</lastBuildDate>
     <item>
       <title>Varsity Vocals: ICCA 2027 South Semifinal (2027-03-13)</title>
       <link>https://carolinatheatre.org/icca-south-semifinal-2/</link>
@@ -329,15 +329,6 @@
       <guid isPermaLink="true">https://carolinatheatre.org/vault-theatre-presents-amelia-earhart/</guid>
       <ev:startdate>2027-01-23</ev:startdate>
       <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2026/06/26-27_FSS_VaultTheatreAmeliaEarhart_1440x810-500x280.png"/>
-    </item>
-    <item>
-      <title>The Nutcracker with a Live Orchestra (2026-12-23)</title>
-      <link>https://carolinatheatre.org/the-nutcracker-6/</link>
-      <description><![CDATA[Category: Dance | 7:00pm | Fletcher Hall]]></description>
-      <pubDate>Mon, 5 Oct 2026 10:15:06 GMT</pubDate>
-      <guid isPermaLink="true">https://carolinatheatre.org/the-nutcracker-6/</guid>
-      <ev:startdate>2026-12-23</ev:startdate>
-      <enclosure type="image/jpeg" url="https://carolinatheatre.org/wp-content/uploads/2026/04/WBC-The-Nutcracker-1440-x-810-500x280.jpg"/>
     </item>
   </channel>
 </rss>
